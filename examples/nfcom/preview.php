@@ -41,8 +41,8 @@ try {
         "indicador_prepago" => "0",
         "indicador_cessao_meios_rede" => "0",
         "destinatario" => [
-            "nome" => "HELIO WOLFF",
-            "cpf" => "06844990960",
+            "nome" => "Consumidor Teste",
+            "cpf" => "12345678909",
             "cnpj" => "",
             "id_outros" => "",
             "inscricao_estadual" => null,

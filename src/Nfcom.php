@@ -49,6 +49,16 @@ class Nfcom extends Base
      * @return \stdClass
      * @throws \Exception
      */
+    public function substitui($payload)
+    {
+        return $this->client->send("POST", "/nfcom/substitui", $payload);
+    }
+
+    /**
+     * @param array $payload
+     * @return \stdClass
+     * @throws \Exception
+     */
     public function busca($payload)
     {
         return $this->client->send("POST", "/nfcom/busca", $payload);

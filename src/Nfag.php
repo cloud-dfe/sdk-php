@@ -49,6 +49,16 @@ class Nfag extends Base
      * @return \stdClass
      * @throws \Exception
      */
+    public function substitui($payload)
+    {
+        return $this->client->send("POST", "/nfag/substitui", $payload);
+    }
+
+    /**
+     * @param array $payload
+     * @return \stdClass
+     * @throws \Exception
+     */
     public function busca($payload)
     {
         return $this->client->send("POST", "/nfag/busca", $payload);
